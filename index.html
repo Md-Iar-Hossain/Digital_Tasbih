@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Digital Tasbih App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="module" src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons/ionicons.esm.js"></script>
+</head>
+<body>
+  <main>
+    <div class="dhikir_display">
+      <span class="prev_btn">
+        <ion-icon name="arrow-dropleft-circle"></ion-icon>
+      </span>
+      <span class="dhikir_name"></span>
+      <span class="next_btn">
+        <ion-icon name="arrow-dropright-circle"></ion-icon>
+      </span>
+    </div>
+    <div class="meaning">
+      <span class="bengali_meaning"></span>
+      <span class="english_meaning"></span>
+    </div>
+    </div>
+    <div class="controller_btn">
+      <span class="settings_btn">
+        <ion-icon name="settings"></ion-icon>
+      </span>
+      <span class="reset_btn">
+        <ion-icon name="refresh"></ion-icon>
+      </span>
+      <span class="sound_btn">
+        <ion-icon name="volume-high"></ion-icon>
+      </span>
+    </div>
+    <div class="dhikir_counter">
+      <span class="count_dhikir" data_value="33">0</span>
+      <span class="count_dhikir_limit"></span>
+    </div>
+    <div class="counter_container">
+      <div class="total">
+        Total: 0
+      </div>
+      <div class="times">
+        Times: 0
+      </div>
+    </div>
+    <div class="dhikir_label_list">
+      <div class="pop_up">
+        <span class="close_btn">
+          <ion-icon name="close-circle"></ion-icon>
+        </span>
+        <h2>Adjust Your Counter Limit</h2>
+        <div class="dhikir_list_config">
+          <div class="row">
+            <span>Duya</span>
+            <span>Counter</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">33</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">33</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">33</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">34</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">100</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">100</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">100</span>
+          </div>
+          <div class="row">
+            <span class="arabic_text"></span>
+            <span class="count_value">100</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="none">
+      <span class="arabic_label" data-limit="">
+        سُبْحَانَ ٱللَّٰهِ
+      </span>
+      <span class="bengali_label">
+        আমি আল্লাহর পবিত্রতা ও মহিমা বর্ণনা করছি
+      </span>
+      <span class="english_label">
+        Glorified is Allah
+      </span>
+      <span class="arabic_label" data-limit="">
+        ٱلْحَمْدُ لِلَّٰهِ
+      </span>
+      <span class="bengali_label">
+        সকল প্রশংসা আল্লাহর জন্য
+      </span>
+      <span class="english_label">
+        Praise be to Allah
+      </span>
+
+      <span class="arabic_label" data-limit="">
+        لاَ إِلٰهَ إِلاَّ ٱللَّهُ
+      </span>
+      <span class="bengali_label">
+        আল্লাহ ছাড়া অন্য কোন ইলাহ নাই
+      </span>
+      <span class="english_label">
+        There is no god except Allah
+      </span>
+
+      <span class="arabic_label" data-limit="">
+        ٱللَّٰهُ أَكْبَرُ
+      </span>
+      <span class="bengali_label">
+        আল্লাহ মহান
+      </span>
+      <span class="english_label">
+        God is Greater [than everything]
+      </span>
+
+      <span class="arabic_label" data-limit="">
+        لَا إِلٰهَ إِلَّا ٱلله مُحَمَّدٌ رَسُولُ ٱلله
+      </span>
+      <span class="bengali_label">
+        আল্লাহ ছাড়া অন্য কোন ইলাহ নাই
+        মুহাম্মদ (সাঃ) আল্লাহর বান্দা ও রাসূল রাসূল
+      </span>
+      <span class="english_label">
+        There is no god except Allah and Prophet Muhammad (pbuh) is the massenger and servant of Allah
+      </span>
+
+      <span class="arabic_label" data-limit="">
+        لاَ حَوْلَ وَلاَ قُوَّةَ إلاّ بِاللهِ
+      </span>
+      <span class="bengali_label">
+        আল্লাহর আশ্রয় ও শক্তি ছাড়া আর কারো ক্ষমতা নাই
+      </span>
+      <span class="english_label">
+        There is no power except Allah's protection and power.
+      </span>
+
+      <span class="arabic_label" data-limit="">سُبْحَانَ اللهِ، وَالحَمْدُ للهِ، وَلا إلَهَ إلاّ اللهُ، وَاللهُ أكْبَرُ
+      </span>
+      <span class="bengali_label">আল্লাহর পবিত্রতা ও প্রশংসা আল্লাহর জন্য এবং আল্লাহ ছাড়া কোন মাবুদ নেই এবং আল্লাহই
+        সর্বশ্রেষ্ঠ।</span>
+      <span class="english_label">
+        Glory to Allah and praise to Allah and there is no God but Allah and Allah is the most great.
+      </span>
+
+      <span class="arabic_label" data-limit="">سُبْحانَ اللهِ وَبِحَمْدِهِ، سُبْحانَ اللهِ العَظِيمِ.</span>
+      <span class="bengali_label">মহিমা ও প্রশংসা আল্লাহর, মহিমা মহান আল্লাহর</span>
+      <span class="english_label">
+        Glory and praise to Allah, Glory to Allah the Great
+      </span>
+    </div>
+  </main>
+  <!---<script
+src="https://unpkg.com/ionicons@4.5.10-0/dist/ionicons.js"></script>--->
+  <script src='script.js'></script>
+</body>
+</html>

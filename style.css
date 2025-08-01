@@ -1,0 +1,192 @@
+@import url(https://fonts.googleapis.com/earlyaccess/amiri.css);
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  color: #fafafa;
+  font-family: arial;
+  background: #152a43;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+main {
+  padding: 1rem;
+  width: 340px;
+  border-radius: 1.5rem;
+  background: #3c5879;
+  border: 2px solid #ddd;
+}
+main span {user-select: none;}
+.hidden {
+  visibility: hidden;
+}
+.dhikir_display {
+  padding: 10px;
+  background: #dfdfdf;
+  border-radius: 0.5rem;
+  display: flex;
+  color: #444;
+  margin: auto;
+  font-weight: 600;
+  align-items: center;
+  justify-content: space-between;
+}
+.prev_btn,.next_btn {
+  font-size: 2.3rem;
+  color: #E57373;
+  transition: all 0.5s ease-in-out;
+}
+.prev_btn:hover, .next_btn:hover {
+   color: #dd4040;
+}
+ion-icon {
+  border-radius: 50%;
+  border: 2px solid;
+  cursor: pointer;
+}
+.dhikir_name {
+  font-size: 1.2rem;
+  padding: 10px;
+  direction: rtl;
+  font-family: 'Amiri', serif;
+}
+.meaning {
+  margin: 1rem 0;
+  text-align: center;
+  font-style: italic;
+}
+.meaning span {
+  display: block;
+  font-size: 13px;
+  margin-block: 0.5rem;
+}
+.controller_btn {
+  font-size: 2rem;
+  margin: 2.5rem 0 1rem;
+  text-align: center;
+  display: flex;
+}
+.controller_btn span {
+  margin: 0 2.1rem;
+}
+.sound_btn.ring ion-icon {
+  background: #07802f;
+}
+.controller_btn ion-icon {
+  transition: all 0.5s ease-in-out;
+}
+.controller_btn ion-icon:hover:not([name='volume-high']) {
+  background: #07802f;
+}
+.dhikir_counter {
+  margin: 2rem 0 1rem;
+  text-align: center;
+  user-select: none;
+  cursor: pointer;
+}
+.count_dhikir {
+  font-size: 7rem;
+}
+.count_dhikir_limit {
+  font-size: 1.5rem;
+}
+.counter_container {
+  margin-right: 1rem;
+  text-align: right;
+  font-size: 14px;
+}
+.total, .times {
+}
+.total {
+  margin: 1rem 0;
+}
+h2 {
+  text-align: center;
+  margin: 1rem 0 1.5rem;
+  color: #fcfcfc;
+}
+.dhikir_label_list {
+  position: absolute;
+  inset: 0;
+  font-size: 0.8rem;
+  background: #0d0d0d;
+  transform: translateY(-50%);
+  -webkit-transition: all 0.5s ease-in;
+  -moz-transition: all 0.5s ease-in;
+  -ms-transition: all 0.5s ease-in;
+  -o-transition: all 0.5s ease-in;
+  transition: all 0.5s ease-in;
+  -webkit-transform: translateX(-100%);
+  -moz-transform: translateX(-100%);
+  -ms-transform: translateX(-100%);
+  -o-transform: translateX(-100%);
+}
+.dhikir_label_list.active {
+  -webkit-transition: all 0.5s ease-out;
+  -moz-transition: all 0.5s ease-out;
+  -ms-transition: all 0.5s ease-out;
+  -o-transition: all 0.5s ease-out;
+  transition: all 0.5s ease-out;
+  -webkit-transform: translateX(0);
+  -moz-transform: translateX(0);
+  -ms-transform: translateX(0);
+  -o-transform: translateX(0);
+  transform: translateX(0);
+}
+.pop_up {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 350px;
+  padding: 2.5rem 10px 1rem 10px;
+  background: #9e75d8;
+  background: #546E7A;
+  -webkit-transform: translate(-50%, -50%);
+  -moz-transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  -o-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+.close_btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 2rem;
+}
+[name="close-circle"] {
+  border: none;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+  margin: 5px;
+  border: 1px solid #ddd;
+}
+.row span {
+  padding: 10px;
+}
+.count_value {
+  text-align: center;
+  cursor: pointer;
+}
+.count_value:hover {
+    outline: 2px solid orange;
+}
+.row input {
+  width: 60px;
+  display: block;
+}
+.none {
+  display: none;
+}
+[class $="_text"] {
+  direction: rtl;
+  font-family: "Amiri", serif;
+}
